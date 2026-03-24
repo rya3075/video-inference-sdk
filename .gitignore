@@ -1,0 +1,39 @@
+# ===== Build folders =====
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+
+# ===== Binaries =====
+*.exe
+*.out
+*.app
+*.so
+*.dll
+*.lib
+
+# ===== Object files =====
+*.o
+*.obj
+
+# ===== VS / Windows =====
+.vs/
+*.vcxproj*
+*.sln
+
+# ===== Logs =====
+*.log
+
+# ===== Media =====
+*.mp4
+*.avi
+*.mkv
+
+# ===== Models =====
+*.engine
+*.onnx
+
+# ===== Misc =====
+*.tmp
+.DS_Store
